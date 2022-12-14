@@ -1,1 +1,1 @@
-Welcome to the mileapponlineassessment wiki!
+Please access this file for the test result:
